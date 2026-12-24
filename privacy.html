@@ -1,1 +1,314 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>سياسة الخصوصية - Ehtyati</title>
+  <style>
+    :root {
+      --bg: #f6f8fb;
+      --card: #ffffff;
+      --text: #1a2233;
+      --muted: #5a6578;
+      --primary: #1a73e8;
+      --primary-soft: #e8f1fd;
+      --border: #e2e8f0;
+      --badge-bg: #eef7f1;
+      --badge-text: #166534;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f172a;
+        --card: #1e293b;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --primary: #60a5fa;
+        --primary-soft: #1e3a5f;
+        --border: #334155;
+        --badge-bg: #143524;
+        --badge-text: #86efac;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Tahoma", "Noto Sans Arabic", Roboto, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.8;
+    }
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 24px 16px 48px;
+    }
+    .top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+    .brand {
+      font-weight: 700;
+      font-size: 1.15rem;
+      color: var(--primary);
+    }
+    .lang-btn {
+      background: var(--card);
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 8px 14px;
+      border-radius: 10px;
+      cursor: pointer;
+      font-size: 0.9rem;
+      font-weight: 600;
+      transition: background 0.15s, border-color 0.15s;
+    }
+    .lang-btn:hover {
+      border-color: var(--primary);
+      background: var(--primary-soft);
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 28px 24px;
+      box-shadow: 0 6px 24px rgba(15, 23, 42, 0.05);
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 1.75rem;
+      line-height: 1.3;
+    }
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin-bottom: 24px;
+    }
+    .badge {
+      background: var(--badge-bg);
+      color: var(--badge-text);
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+    }
+    h2 {
+      margin: 28px 0 10px;
+      font-size: 1.18rem;
+      color: var(--primary);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+    }
+    p { margin: 0 0 12px; }
+    ul {
+      margin: 0 0 12px;
+      padding-inline-start: 22px;
+    }
+    li { margin-bottom: 6px; }
+    .highlight {
+      background: var(--primary-soft);
+      border-inline-start: 4px solid var(--primary);
+      padding: 14px 16px;
+      border-radius: 10px;
+      margin: 16px 0;
+    }
+    a {
+      color: var(--primary);
+      text-decoration: none;
+    }
+    a:hover { text-decoration: underline; }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.86rem;
+      margin-top: 24px;
+    }
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="top-bar">
+      <div class="brand">Ehtyati</div>
+      <button id="langToggle" class="lang-btn" type="button" onclick="toggleLang()">English</button>
+    </div>
 
+    <!-- Arabic Content -->
+    <main id="content-ar" class="card" dir="rtl" lang="ar">
+      <h1>سياسة الخصوصية لتطبيق Ehtyati</h1>
+      <div class="meta">
+        <span>آخر تحديث: 24 ديسمبر 2026</span>
+        <span class="badge">التخزين المحلي فقط</span>
+      </div>
+
+      <p>
+        يوضح هذا المستند كيفية تعامل تطبيق <strong>Ehtyati</strong> (معرّف الحزمة: <code>com.ehtyati</code>) مع بياناتك عند استخدامك للتطبيق. باستخدامك لتطبيق Ehtyati، فإنك توافق على الممارسات الموضحة في سياسة الخصوصية هذه.
+      </p>
+
+      <div class="highlight">
+        <strong>ملخص سريع:</strong> جميع النصوص التي تنسخها أو تضيفها في التطبيق تُحفظ <strong>محليًا على جهازك فقط</strong>، ولا يتم إرسالها أو رفعها إلى أي خادم خارجي.
+      </div>
+
+      <h2>1. البيانات التي يتعامل معها التطبيق</h2>
+      <ul>
+        <li><strong>النصوص المنسوخة وسجل الحافظة:</strong> عند تفعيلك لخدمة إمكانية الوصول، يلتقط التطبيق النصوص التي تنسخها (أو تضيفها يدويًا) ويحفظها في ملف محلي داخل مساحة التطبيق الخاصة على جهازك فقط (بحد أقصى 2000 عنصر). لا يتم إرسال هذه النصوص إلى أي خادم ولا تتم مشاركتها مع أي طرف ثالث.</li>
+        <li><strong>النسخ الاحتياطي السحابي:</strong> تم تعطيل النسخ الاحتياطي التلقائي لبيانات التطبيق (<code>allowBackup="false"</code>) لضمان بقاء نصوصك على جهازك فقط.</li>
+        <li><strong>عدم جمع البيانات الشخصية مباشرة:</strong> لا يتطلب التطبيق إنشاء حساب، ولا نجمع اسمك أو بريدك الإلكتروني أو موقعك الجغرافي أو أي بيانات شخصية تعريفية.</li>
+      </ul>
+
+      <h2>2. الأذونات والخدمات المستخدمة</h2>
+      <ul>
+        <li><strong>خدمة إمكانية الوصول (Accessibility Service):</strong> تُستخدم لاكتشاف النصوص التي تنسخها وحفظها في سجل الحافظة، ولإتاحة ميزة نسخ النص الظاهر على الشاشة عند اختيارك لها. لا تُستخدم هذه الخدمة لأي غرض آخر ولا ترسل محتوى الشاشة خارج جهازك.</li>
+        <li><strong>الإشعارات (POST_NOTIFICATIONS):</strong> تُستخدم لعرض إشعار وصول سريع يتيح لك فتح سجل الحافظة بسهولة من شريط الإشعارات.</li>
+        <li><strong>الإنترنت وحالة الشبكة (INTERNET / ACCESS_NETWORK_STATE):</strong> مطلوبة لعرض الإعلانات عبر Google AdMob والتحقق من الاتصال بالشبكة.</li>
+        <li><strong>التحقق من مانع الإعلانات:</strong> يتحقق التطبيق محليًا من وجود بعض تطبيقات حظر الإعلانات أو قيود DNS التي تمنع تحميل الإعلانات، وذلك لإبلاغ المستخدم داخل التطبيق فقط؛ ولا يتم جمع أو إرسال قائمة التطبيقات المثبتة إلى أي جهة خارجية.</li>
+      </ul>
+
+      <h2>3. الإعلانات وخدمات الطرف الثالث (Google AdMob)</h2>
+      <p>
+        يعرض تطبيق Ehtyati إعلانات مقدّمة من <strong>Google AdMob</strong> لدعم استمرار التطبيق مجانًا. قد يقوم Google AdMob بجمع بعض المعلومات تلقائيًا (مثل معرّف الإعلانات الخاص بالجهاز، وعنوان IP، ومعلومات الجهاز الأساسية، وبيانات التفاعل مع الإعلانات) لتقديم الإعلانات وقياس أدائها والحد من الاحتيال، وذلك وفقًا لسياسات Google.
+      </p>
+      <p>
+        يمكنك الاطلاع على سياسة خصوصية Google من هنا:
+        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">policies.google.com/privacy</a>
+        وكيفية استخدام Google للبيانات في تطبيقات الشركاء:
+        <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">policies.google.com/technologies/partner-sites</a>
+      </p>
+
+      <h2>4. التحكم في بياناتك وحذفها</h2>
+      <p>
+        تملك السيطرة الكاملة على بياناتك المحفوظة محليًا؛ يمكنك في أي وقت:
+      </p>
+      <ul>
+        <li>حذف أي نص منسوخ على حدة من داخل التطبيق.</li>
+        <li>استخدام خيار <strong>«مسح الكل»</strong> لحذف سجل الحافظة بالكامل فورًا.</li>
+        <li>إيقاف خدمة إمكانية الوصول من إعدادات النظام في أي وقت.</li>
+        <li>إلغاء تثبيت التطبيق لحذف جميع البيانات المحلية المرتبطة به نهائيًا.</li>
+      </ul>
+
+      <h2>5. خصوصية الأطفال</h2>
+      <p>
+        لا يستهدف التطبيق الأطفال دون سن 13 عامًا، ولا نجمع عن قصد أي معلومات شخصية من الأطفال.
+      </p>
+
+      <h2>6. التعديلات على سياسة الخصوصية</h2>
+      <p>
+        قد نقوم بتحديث سياسة الخصوصية هذه من وقت لآخر. سيتم نشر أي تحديث على هذه الصفحة مع تحديث تاريخ «آخر تحديث» في الأعلى.
+      </p>
+
+      <h2>7. التواصل معنا</h2>
+      <p>
+        إذا كانت لديك أي أسئلة أو استفسارات حول سياسة الخصوصية، يمكنك التواصل معنا عبر:
+      </p>
+      <ul>
+        <li>صفحة الروابط الرسمية: <a href="https://linktr.ee/mohamedabdelfattah" target="_blank" rel="noopener noreferrer">linktr.ee/mohamedabdelfattah</a></li>
+        <li>تيليجرام: <a href="https://t.me/mohamedabdelfattah4" target="_blank" rel="noopener noreferrer">@mohamedabdelfattah4</a></li>
+      </ul>
+    </main>
+
+    <!-- English Content -->
+    <main id="content-en" class="card hidden" dir="ltr" lang="en">
+      <h1>Privacy Policy for Ehtyati</h1>
+      <div class="meta">
+        <span>Last updated: December 24, 2026</span>
+        <span class="badge">Local Storage Only</span>
+      </div>
+
+      <p>
+        This Privacy Policy explains how <strong>Ehtyati</strong> (package name: <code>com.ehtyati</code>) handles your information when you use the app. By using Ehtyati, you agree to the practices described in this policy.
+      </p>
+
+      <div class="highlight">
+        <strong>Summary:</strong> All texts you copy or add in Ehtyati are stored <strong>locally on your device only</strong> and are never sent or uploaded to any external server.
+      </div>
+
+      <h2>1. Data Handled by the App</h2>
+      <ul>
+        <li><strong>Copied Texts &amp; Clipboard History:</strong> When you enable the Accessibility Service, the app saves texts you copy (or add manually) in a local file inside the app's private storage on your device (up to 2,000 items). These texts are never transmitted to any server or shared with third parties.</li>
+        <li><strong>Cloud Backup:</strong> Automatic cloud backup is disabled (<code>allowBackup="false"</code>) to keep your clipboard history strictly on your device.</li>
+        <li><strong>No Direct Personal Data Collection:</strong> The app does not require an account and we do not collect your name, email address, location, or other directly identifying personal information.</li>
+      </ul>
+
+      <h2>2. Permissions &amp; Services Used</h2>
+      <ul>
+        <li><strong>Accessibility Service:</strong> Used to detect text you copy and save it to your clipboard history, and to support copying visible text from the screen when you choose to use that feature. It is not used for any other purpose and never sends screen content off your device.</li>
+        <li><strong>Notifications (POST_NOTIFICATIONS):</strong> Used to display a quick-access notification so you can open your clipboard history from the notification shade.</li>
+        <li><strong>Internet &amp; Network State (INTERNET / ACCESS_NETWORK_STATE):</strong> Required to load and display ads via Google AdMob and check connectivity.</li>
+        <li><strong>Ad-Blocker Check:</strong> The app checks locally for certain ad-blocking apps or DNS restrictions that block ad loading, solely to notify you inside the app. No list of installed apps is collected or sent anywhere.</li>
+      </ul>
+
+      <h2>3. Advertising &amp; Third-Party Services (Google AdMob)</h2>
+      <p>
+        Ehtyati displays ads provided by <strong>Google AdMob</strong> to keep the app free. AdMob may automatically collect certain information (such as device advertising identifiers, IP address, basic device information, and ad interaction data) to serve and measure ads and prevent fraud, in accordance with Google's policies.
+      </p>
+      <p>
+        Learn more in Google's Privacy Policy:
+        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">policies.google.com/privacy</a>
+        and how Google uses data from partner apps:
+        <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">policies.google.com/technologies/partner-sites</a>
+      </p>
+
+      <h2>4. Your Control &amp; Data Deletion</h2>
+      <p>You have full control over your locally stored data. At any time, you can:</p>
+      <ul>
+        <li>Delete any individual saved text inside the app.</li>
+        <li>Use <strong>"Delete all"</strong> to permanently clear your entire clipboard history.</li>
+        <li>Disable the Accessibility Service from your device Settings at any time.</li>
+        <li>Uninstall the app to remove all locally stored app data.</li>
+      </ul>
+
+      <h2>5. Children's Privacy</h2>
+      <p>
+        Ehtyati is not directed at children under the age of 13, and we do not knowingly collect personal information from children.
+      </p>
+
+      <h2>6. Changes to This Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated "Last updated" date at the top.
+      </p>
+
+      <h2>7. Contact Us</h2>
+      <p>If you have any questions about this Privacy Policy, you can reach us via:</p>
+      <ul>
+        <li>Official Links: <a href="https://linktr.ee/mohamedabdelfattah" target="_blank" rel="noopener noreferrer">linktr.ee/mohamedabdelfattah</a></li>
+        <li>Telegram: <a href="https://t.me/mohamedabdelfattah4" target="_blank" rel="noopener noreferrer">@mohamedabdelfattah4</a></li>
+      </ul>
+    </main>
+
+    <footer>
+      &copy; 2026 Ehtyati &mdash; com.ehtyati
+    </footer>
+  </div>
+
+  <script>
+    function toggleLang() {
+      const ar = document.getElementById('content-ar');
+      const en = document.getElementById('content-en');
+      const btn = document.getElementById('langToggle');
+      const showingAr = !ar.classList.contains('hidden');
+      if (showingAr) {
+        ar.classList.add('hidden');
+        en.classList.remove('hidden');
+        document.documentElement.lang = 'en';
+        document.documentElement.dir = 'ltr';
+        document.title = 'Privacy Policy - Ehtyati';
+        btn.textContent = 'العربية';
+      } else {
+        en.classList.add('hidden');
+        ar.classList.remove('hidden');
+        document.documentElement.lang = 'ar';
+        document.documentElement.dir = 'rtl';
+        document.title = 'سياسة الخصوصية - Ehtyati';
+        btn.textContent = 'English';
+      }
+    }
+  </script>
+</body>
+</html>
